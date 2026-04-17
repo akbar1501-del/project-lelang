@@ -1,4 +1,6 @@
 <?php include 'koneksi.php'; ?>
+// tambah PHP
+// Nama: Fadhil
 
 <?php
 if (isset($_POST['simpan'])) {

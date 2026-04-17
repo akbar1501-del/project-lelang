@@ -1,4 +1,6 @@
 <?php include 'koneksi.php'; 
+// Update / Edit PHP
+// Nama: Ketrin
 
 $id = $_GET['id'];
 $data = $conn->query("SELECT * FROM barang_lelang WHERE id=$id")->fetch_assoc();

@@ -1,4 +1,6 @@
 <?php include 'koneksi.php'; ?>
+// Read PHP
+// Nama: Akbar Ali Sonjaya
 
 <!DOCTYPE html>
 <html>

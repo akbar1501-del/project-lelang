@@ -1,4 +1,6 @@
 <?php
+// Delete PHP
+// Nama: Farid
 include 'koneksi.php';
 
 $id = $_GET['id'];
